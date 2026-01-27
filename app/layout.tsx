@@ -89,7 +89,7 @@ export default function RootLayout({
       <body className={`${clashDisplay.variable} font-sans antialiased`}>
         <div className="flex min-h-screen flex-col">
           <Navbar menuItems={menuItems} />
-          <section className="flex-1 px-4 md:px-6">{children}</section>
+          <section className="flex-1 px-4 pb-20 md:px-6">{children}</section>
         </div>
       </body>
     </html>
