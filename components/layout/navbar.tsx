@@ -65,7 +65,7 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
                   </DropdownMenuTrigger>
                   <DropdownMenuContent
                     // align="start"
-                    className="mt-2 space-y-3 rounded-sm border-none shadow-none"
+                    className="mt-2 space-y-2 rounded-sm border-none py-4 shadow-none"
                   >
                     {item.subMenu.map((subItem, idx) => (
                       <DropdownMenuItem
@@ -100,7 +100,7 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
           <Button
             size="lg"
             asChild
-            className="rounded-4xl bg-[#302E8F]! text-base"
+            className="rounded-4xl bg-[#302E8F]! text-sm transition hover:opacity-90 sm:text-base"
           >
             <Link href="#">Watch Live</Link>
           </Button>
@@ -148,7 +148,7 @@ const MenuItemComponent = ({
           <div key={idx} className="w-full">
             <Button
               variant="ghost"
-              className="h-auto p-0! text-base! ring-0!"
+              className="h-auto bg-transparent! p-0! text-base! ring-0!"
               onClick={() => setIsOpen(!isOpen)}
             >
               {item.title}

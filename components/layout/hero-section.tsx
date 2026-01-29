@@ -11,8 +11,8 @@ const HeroSection = () => {
         src="/videos/zm.gif"
         alt="video background"
         fill
-        unoptimized
-        quality={100}
+        unoptimized={true}
+        quality={75}
         loading="eager"
         className="absolute inset-0 h-full w-full object-cover"
       />
@@ -35,19 +35,32 @@ const HeroSection = () => {
           Lorem ipsum dolor sit amet consectetur. Leo in sed magna sapien purus
           augue duis...
         </p>
-        <Button
-          asChild
-          size="lg"
-          className="mt-6 max-w-min cursor-pointer rounded-full bg-[#302E8F]! px-6 py-3 transition"
-        >
-          <Link href="/contact-us">
-            Visit Us
-            <ArrowRight />
-          </Link>
-        </Button>
+        <div className="mt-6">
+          <Button
+            asChild
+            size="lg"
+            className="cursor-pointer rounded-full bg-[#302E8F]! px-6 py-3 text-sm transition hover:opacity-90 sm:text-base"
+          >
+            <Link href="/contact-us">
+              Visit Us
+              <ArrowRight />
+            </Link>
+          </Button>
+        </div>
       </div>
     </section>
   );
 };
+
+<Button
+  asChild
+  size="lg"
+  className="inline-flex items-center gap-2 rounded-full bg-[#302E8F]! px-6 py-3 text-sm transition hover:opacity-90 sm:text-base"
+>
+  <Link href="/about-us">
+    Read More
+    <ArrowRight className="h-4 w-4" />
+  </Link>
+</Button>;
 
 export default HeroSection;

@@ -1,4 +1,4 @@
-import MissionCard from "../common/mission-card";
+import Card from "../common/card";
 
 const MissionSection = () => {
   return (
@@ -9,15 +9,15 @@ const MissionSection = () => {
           <span className="font-light">Story & Mission</span>
         </h2>
 
-        <p className="text-base leading-relaxed text-neutral-600 sm:text-lg">
+        <p className="text-base leading-relaxed sm:text-lg">
           Lorem ipsum dolor sit amet consectetur. Leo in sed magna sapien purus
           augue duis. Id imperdiet a tristique quam.
         </p>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 place-self-center sm:grid-cols-2 lg:grid-cols-3">
         {[...Array(3)].map((_, idx) => (
-          <MissionCard key={idx} />
+          <Card key={idx} />
         ))}
       </div>
     </section>

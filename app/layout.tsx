@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/layout/navbar";
+import Footer from "@/components/layout/footer";
 
 const clashDisplay = localFont({
   src: [
@@ -90,6 +91,7 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col">
           <Navbar menuItems={menuItems} />
           <section className="flex-1 px-4 pb-20 md:px-6">{children}</section>
+          <Footer />
         </div>
       </body>
     </html>
