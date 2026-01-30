@@ -99,7 +99,7 @@ const menuItems = [
   },
   {
     title: "Blog",
-    slug: "/blog",
+    slug: "/blogs",
   },
   {
     title: "Contact Us",
