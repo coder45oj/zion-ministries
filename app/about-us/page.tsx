@@ -2,6 +2,7 @@ import MissionBlock from "@/components/common/mission-block";
 import SectionBlock from "@/components/common/section-block";
 import ServiceCard from "@/components/common/service-card";
 import Image from "next/image";
+import MinistriesAccordion from "@/components/common/ministries-accordion";
 
 export default function About() {
   return (
@@ -129,7 +130,7 @@ export default function About() {
           </>
         }
       >
-        <p className="text-lg">Ministries</p>
+        <MinistriesAccordion />
       </SectionBlock>
     </div>
   );
