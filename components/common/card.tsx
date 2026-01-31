@@ -31,7 +31,7 @@ const Card = ({ blog, imageUrl, title, description }: CardProps) => {
               className="cursor-pointer rounded-full bg-white! text-black! transition hover:opacity-90"
               asChild
             >
-              <Link href="#">
+              <Link href="/blogs/slug">
                 <ArrowRight className="size-6 -rotate-45" />
               </Link>
             </Button>
