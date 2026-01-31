@@ -33,21 +33,11 @@ const clashDisplay = localFont({
 
 const georgia = localFont({
   src: [
-    // {
-    //   path: "../public/fonts/ClashDisplay-Regular.otf",
-    //   weight: "400",
-    //   style: "normal",
-    // },
     {
       path: "../public/fonts/georgia.ttf",
       weight: "500",
       style: "normal",
     },
-    // {
-    //   path: "../public/fonts/ClashDisplay-Semibold.otf",
-    //   weight: "600",
-    //   style: "normal",
-    // },
     {
       path: "../public/fonts/georgiab.ttf",
       weight: "700",
@@ -73,15 +63,15 @@ const menuItems = [
     subMenu: [
       {
         title: "Ministries",
-        slug: "/about-us",
+        slug: "/about-us#ministries",
       },
       {
         title: "Our Services",
-        slug: "/about-us",
+        slug: "/about-us#services",
       },
       {
         title: "Our Leadership",
-        slug: "/about-us",
+        slug: "/about-us#leadership",
       },
       {
         title: "Upcoming Events",
