@@ -1,20 +1,18 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 const HeroSection = () => {
   return (
     <section className="relative h-screen w-full overflow-hidden rounded-xl">
       {/* Video */}
-      <Image
-        src="/videos/zm.gif"
-        alt="video background"
-        fill
-        unoptimized={true}
-        quality={75}
-        loading="eager"
+      <video
         className="absolute inset-0 h-full w-full object-cover"
+        src="/videos/zm.mp4"
+        autoPlay
+        loop
+        muted
+        playsInline
       />
 
       {/* Overlay */}
