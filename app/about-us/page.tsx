@@ -26,7 +26,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="relative w-full">
+        <div className="relative h-80 w-full md:h-112">
           <Image
             src="/images/about.jpg"
             alt="about zcm"
@@ -38,7 +38,7 @@ export default function About() {
 
       {/* Leadership section */}
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:gap-16 lg:grid-cols-[45%_55%]">
-        <div className="relative h-64 w-full overflow-hidden rounded-2xl sm:h-80 lg:h-105">
+        <div className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 lg:h-105">
           <Image
             src="/images/leadership.png"
             alt="Our Giving"
