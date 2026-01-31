@@ -38,6 +38,7 @@ interface NavbarProps {
 
 const Navbar = ({ menuItems = [] }: NavbarProps) => {
   const [open, setOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState<string | null>(null);
   const pathname = usePathname();
 
   const onClose = () => setOpen(false);
@@ -53,11 +54,20 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
           <div className="flex items-center gap-8 text-base font-medium">
             {menuItems.map((item, idx) =>
               item.subMenu ? (
-                <DropdownMenu key={idx}>
+                <DropdownMenu
+                  key={idx}
+                  open={dropdownOpen === item.title}
+                  onOpenChange={(open) => !open && setDropdownOpen(null)}
+                >
                   <DropdownMenuTrigger asChild className="ring-0!">
                     <Button
                       variant="ghost"
                       className="h-auto p-0! text-base hover:bg-transparent"
+                      onClick={() =>
+                        setDropdownOpen(
+                          dropdownOpen === item.title ? null : item.title,
+                        )
+                      }
                     >
                       {item.title}
                       <ChevronDown />
@@ -75,6 +85,7 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
                         <Link
                           href={subItem.slug}
                           className="hover:text-[#302E8F]"
+                          onClick={() => setDropdownOpen(null)}
                         >
                           {subItem.title}
                         </Link>
