@@ -8,7 +8,7 @@ const HeroSection = () => {
       {/* Video */}
       <video
         className="absolute inset-0 h-full w-full object-cover"
-        src="/videos/zm.mp4"
+        src="/videos/zcm.mp4"
         autoPlay
         loop
         muted
