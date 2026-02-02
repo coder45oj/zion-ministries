@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
+import { MENU_ITEMS } from "@/lib/data";
 
 const clashDisplay = localFont({
   src: [
@@ -51,51 +52,10 @@ const georgia = localFont({
 export const metadata: Metadata = {
   title: "Zion Covenant Ministries",
   description: "Official Website of Zion Covenant Ministries",
+  icons: {
+    icon: "/images/zm-logo.png",
+  },
 };
-
-const menuItems = [
-  {
-    title: "Home",
-    slug: "/",
-  },
-  {
-    title: "About Us",
-    subMenu: [
-      {
-        title: "Ministries",
-        slug: "/about-us#ministries",
-      },
-      {
-        title: "Our Services",
-        slug: "/about-us#services",
-      },
-      {
-        title: "Our Leadership",
-        slug: "/about-us#leadership",
-      },
-      {
-        title: "Upcoming Events",
-        slug: "/upcoming-events",
-      },
-    ],
-  },
-  {
-    title: "Sermons",
-    slug: "/sermons",
-  },
-  {
-    title: "Give",
-    slug: "/give",
-  },
-  {
-    title: "Blog",
-    slug: "/blogs",
-  },
-  {
-    title: "Contact Us",
-    slug: "/contact-us",
-  },
-];
 
 export default function RootLayout({
   children,
@@ -108,7 +68,7 @@ export default function RootLayout({
         className={`${clashDisplay.variable} ${georgia.variable} font-sans antialiased`}
       >
         <div className="flex min-h-screen flex-col">
-          <Navbar menuItems={menuItems} />
+          <Navbar menuItems={MENU_ITEMS} />
           <section className="flex-1 px-4 pb-20 md:px-6">{children}</section>
           <Footer />
         </div>
