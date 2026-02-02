@@ -38,7 +38,7 @@ const GivingSection = () => {
           asChild
           className="inline-flex gap-2 rounded-full bg-[#302E8F]! px-8 py-6 text-sm transition hover:opacity-90 sm:text-base"
         >
-          <Link href="/about-us">
+          <Link href="/give">
             Give Now
             <ArrowRight className="h-4 w-4" />
           </Link>

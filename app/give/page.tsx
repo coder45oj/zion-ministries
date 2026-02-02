@@ -44,7 +44,7 @@ export default function GivePage() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl items-center gap-x-12 sm:gap-x-16 lg:grid-cols-[45%_55%]">
+      <section className="mx-auto grid max-w-6xl items-center gap-x-12 px-4 sm:gap-x-16 lg:grid-cols-[45%_55%]">
         <h2 className="mb-4 text-3xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
           <span className="font-bold">Why</span>{" "}
           <span className="font-light">Giving?</span>

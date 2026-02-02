@@ -36,7 +36,7 @@ const BlogSection = () => {
           size="lg"
           className="max-w-min cursor-pointer rounded-full bg-[#302E8F]! px-6 py-3 text-sm transition hover:opacity-90 sm:text-base"
         >
-          <Link href="/contact-us">
+          <Link href="/blogs">
             View More
             <ArrowRight />
           </Link>

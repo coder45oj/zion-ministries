@@ -41,7 +41,7 @@ const SermonSection = () => {
           size="lg"
           className="inline-flex items-center gap-2 rounded-full bg-[#302E8F]! px-6 py-3 text-sm transition hover:opacity-90 sm:text-base"
         >
-          <Link href="/about-us">
+          <Link href="/sermons">
             View More
             <ArrowRight className="h-4 w-4" />
           </Link>
