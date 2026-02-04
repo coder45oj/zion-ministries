@@ -30,7 +30,11 @@ const items = [
 const SermonSection = () => {
   return (
     <section className="space-y-8 sm:space-y-10">
-      <div className="flex flex-wrap items-center justify-between gap-4 sm:gap-5">
+      <div
+        className="flex flex-wrap items-center justify-between gap-4 sm:gap-5"
+        data-aos="fade-up"
+        data-aos-duration="800"
+      >
         <h2 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
           <span className="font-bold">Our</span>{" "}
           <span className="font-light">Sermons</span>
@@ -48,7 +52,9 @@ const SermonSection = () => {
         </Button>
       </div>
 
-      <MediaCarousel items={items} />
+      <div data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+        <MediaCarousel items={items} />
+      </div>
     </section>
   );
 };

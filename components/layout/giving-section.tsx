@@ -7,7 +7,11 @@ const GivingSection = () => {
   return (
     <section className="mx-auto grid max-w-6xl items-center gap-8 sm:gap-12 lg:grid-cols-[45%_55%] lg:gap-16">
       {/* Image */}
-      <div className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 sm:rounded-2xl lg:h-105">
+      <div
+        className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 sm:rounded-2xl lg:h-105"
+        data-aos="fade-right"
+        data-aos-duration="800"
+      >
         <Image
           src="/images/giving.png"
           alt="Our Giving"
@@ -18,7 +22,11 @@ const GivingSection = () => {
       </div>
 
       {/* Content */}
-      <div className="max-w-xl space-y-4">
+      <div
+        className="max-w-xl space-y-4"
+        data-aos="fade-left"
+        data-aos-duration="800"
+      >
         <h2 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
           <span className="font-bold">Our</span>{" "}
           <span className="font-light">Giving</span>

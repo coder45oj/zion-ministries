@@ -19,7 +19,11 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-[linear-gradient(270deg,rgba(0,0,0,0)_36.5%,rgba(0,0,0,0.75)_62.09%)]" />
 
       {/* Content */}
-      <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center px-4 text-white sm:px-8 md:px-12 lg:px-16">
+      <div
+        className="relative z-20 flex h-full max-w-4xl flex-col justify-center px-4 text-white sm:px-8 md:px-12 lg:px-16"
+        data-aos="fade-up"
+        data-aos-duration="1000"
+      >
         <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
           For God.
           <br />
@@ -49,16 +53,5 @@ const HeroSection = () => {
     </section>
   );
 };
-
-<Button
-  asChild
-  size="lg"
-  className="inline-flex items-center gap-2 rounded-full bg-[#302E8F]! px-6 py-3 text-sm transition hover:opacity-90 sm:text-base"
->
-  <Link href="/about-us">
-    Read More
-    <ArrowRight className="h-4 w-4" />
-  </Link>
-</Button>;
 
 export default HeroSection;

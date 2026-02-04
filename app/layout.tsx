@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
+import AOSInit from "@/components/common/aos-init";
 import { MENU_ITEMS } from "@/lib/data";
 
 const clashDisplay = localFont({
@@ -67,6 +68,7 @@ export default function RootLayout({
       <body
         className={`${clashDisplay.variable} ${georgia.variable} font-sans antialiased`}
       >
+        <AOSInit />
         <div className="flex min-h-screen flex-col">
           <Navbar menuItems={MENU_ITEMS} />
           <section className="flex-1 pb-12 sm:pb-16 md:pb-20">

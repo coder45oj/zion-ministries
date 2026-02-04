@@ -9,7 +9,11 @@ export default function About() {
     <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Hero section */}
       <section className="grid gap-8 py-4 sm:gap-12 sm:py-6 md:grid-cols-2 md:gap-16">
-        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]">
+        <div
+          className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]"
+          data-aos="fade-right"
+          data-aos-duration="800"
+        >
           <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
             Us
           </h1>
@@ -29,7 +33,11 @@ export default function About() {
           </p>
         </div>
 
-        <div className="relative h-80 w-full md:h-112">
+        <div
+          className="relative h-80 w-full md:h-112"
+          data-aos="fade-left"
+          data-aos-duration="800"
+        >
           <Image
             src="/images/about.jpg"
             alt="about zcm"
@@ -44,7 +52,11 @@ export default function About() {
         id="leadership"
         className="mx-auto grid max-w-6xl items-center gap-8 sm:gap-12 lg:grid-cols-[45%_55%] lg:gap-16"
       >
-        <div className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 lg:h-105">
+        <div
+          className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 lg:h-105"
+          data-aos="fade-right"
+          data-aos-duration="800"
+        >
           <Image
             src="/images/leadership.png"
             alt="Our Giving"
@@ -54,7 +66,11 @@ export default function About() {
           />
         </div>
 
-        <div className="max-w-xl space-y-4">
+        <div
+          className="max-w-xl space-y-4"
+          data-aos="fade-left"
+          data-aos-duration="800"
+        >
           <p className="text-xs tracking-wide sm:text-sm md:text-base">
             Our Leadership
           </p>
@@ -86,22 +102,40 @@ export default function About() {
           }
         >
           <div className="grid gap-6 sm:gap-8 md:grid-cols-2 lg:gap-10">
-            <MissionBlock
-              title="Mission"
-              description="As A church is to teach and preach the undiluted word of God for salvation, deliverance, healing and raising intercessors in every Family."
-            />
-            <MissionBlock
-              title="Method: Our How"
-              description="Through Evangelism, Bible studies, intense prayers, Delivering People that we would mentor to mentor others."
-            />
-            <MissionBlock
-              title="Goal: Where we are heading"
-              description="To see Souls save, grow in Christ, be disciples made intercessors and be Rapture ready for Christ."
-            />
-            <MissionBlock
-              title="What makes Zion Covenant Ministries unique"
-              description="Its is strong emphasis on covenant relationship with God, spiritual growth, prayer, prophetic teaching, and practical Christian living."
-            />
+            {[
+              {
+                title: "Mission",
+                description:
+                  "As A church is to teach and preach the undiluted word of God for salvation, deliverance, healing and raising intercessors in every Family.",
+              },
+              {
+                title: "Method: Our How",
+                description:
+                  "Through Evangelism, Bible studies, intense prayers, Delivering People that we would mentor to mentor others.",
+              },
+              {
+                title: "Goal: Where we are heading",
+                description:
+                  "To see Souls save, grow in Christ, be disciples made intercessors and be Rapture ready for Christ.",
+              },
+              {
+                title: "What makes Zion Covenant Ministries unique",
+                description:
+                  "Its is strong emphasis on covenant relationship with God, spiritual growth, prayer, prophetic teaching, and practical Christian living.",
+              },
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                data-aos="fade-up"
+                data-aos-delay={idx * 100}
+                data-aos-duration="600"
+              >
+                <MissionBlock
+                  title={item.title}
+                  description={item.description}
+                />
+              </div>
+            ))}
           </div>
         </SectionBlock>
       </section>
@@ -118,13 +152,19 @@ export default function About() {
         >
           <div className="mx-auto grid max-w-6xl gap-5 place-self-center sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-8">
             {[...Array(3)].map((_, idx) => (
-              <ServiceCard
+              <div
                 key={idx}
-                title="Sunday Special Service"
-                date="Sunday"
-                time="09:00 WAT"
-                image="/images/service.jpg"
-              />
+                data-aos="fade-up"
+                data-aos-delay={idx * 100}
+                data-aos-duration="600"
+              >
+                <ServiceCard
+                  title="Sunday Special Service"
+                  date="Sunday"
+                  time="09:00 WAT"
+                  image="/images/service.jpg"
+                />
+              </div>
             ))}
           </div>
         </SectionBlock>

@@ -7,16 +7,16 @@ export const MENU_ITEMS = [
     title: "About Us",
     subMenu: [
       {
-        title: "Ministries",
-        slug: "/about-us#ministries",
+        title: "Our Leadership",
+        slug: "/about-us#leadership",
       },
       {
         title: "Our Services",
         slug: "/about-us#services",
       },
       {
-        title: "Our Leadership",
-        slug: "/about-us#leadership",
+        title: "Ministries",
+        slug: "/about-us#ministries",
       },
       {
         title: "Upcoming Events",

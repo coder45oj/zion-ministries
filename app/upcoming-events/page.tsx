@@ -16,7 +16,11 @@ export default function EventsPage() {
     <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Hero section */}
       <section className="grid gap-8 py-4 sm:gap-12 sm:py-6 md:grid-cols-2 md:gap-16">
-        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]">
+        <div
+          className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]"
+          data-aos="fade-right"
+          data-aos-duration="800"
+        >
           <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
             Upcoming
           </h1>
@@ -30,7 +34,11 @@ export default function EventsPage() {
           </p>
         </div>
 
-        <div className="relative h-80 w-full md:h-112">
+        <div
+          className="relative h-80 w-full md:h-112"
+          data-aos="fade-left"
+          data-aos-duration="800"
+        >
           <Image
             src="/images/giving.png"
             alt="giving"
@@ -49,10 +57,14 @@ export default function EventsPage() {
             </>
           }
         >
-          <div className="grid gap-6 lg:grid-cols-[280px_1fr] lg:gap-8">
-            <div className="space-y-6">
+          <div className="grid gap-6 sm:gap-8 lg:grid-cols-[280px_1fr] lg:gap-8">
+            <div
+              className="space-y-5 sm:space-y-6"
+              data-aos="fade-right"
+              data-aos-duration="800"
+            >
               <div>
-                <h3 className="mb-3 text-sm font-medium tracking-wide">
+                <h3 className="mb-3 text-xs font-medium tracking-wide sm:text-sm">
                   Search
                 </h3>
                 <Input
@@ -99,10 +111,17 @@ export default function EventsPage() {
               </div>
             </div>
 
-            <div>
+            <div data-aos="fade-left" data-aos-duration="800">
               <div>
                 {[...Array(10)].map((_, idx) => (
-                  <EventCard key={idx} />
+                  <div
+                    key={idx}
+                    data-aos="fade-up"
+                    data-aos-delay={idx * 50}
+                    data-aos-duration="400"
+                  >
+                    <EventCard />
+                  </div>
                 ))}
               </div>
 

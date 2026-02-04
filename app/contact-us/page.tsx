@@ -6,7 +6,11 @@ export default function ContactPage() {
   return (
     <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Map */}
-      <section className="relative overflow-hidden rounded-lg sm:rounded-xl">
+      <section
+        className="relative overflow-hidden rounded-lg sm:rounded-xl"
+        data-aos="fade-up"
+        data-aos-duration="800"
+      >
         <div className="aspect-video w-full bg-gray-200 sm:aspect-21/9">
           <iframe
             className="h-full w-full"
@@ -23,7 +27,11 @@ export default function ContactPage() {
 
       <section className="space-y-8 sm:space-y-12">
         {/* Heading */}
-        <div className="mx-auto max-w-2xl space-y-3 text-center sm:space-y-4">
+        <div
+          className="mx-auto max-w-2xl space-y-3 text-center sm:space-y-4"
+          data-aos="fade-up"
+          data-aos-duration="800"
+        >
           <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             <span className="font-bold">Drop a</span>{" "}
             <span className="font-light">Prayer Request</span>
@@ -38,18 +46,33 @@ export default function ContactPage() {
         {/* Content */}
         <div className="grid gap-8 sm:gap-10 md:grid-cols-[auto_1fr] md:gap-12 lg:gap-16">
           {/* Socials */}
-          <div className="flex justify-center md:justify-start">
+          <div
+            className="flex justify-center md:justify-start"
+            data-aos="fade-right"
+            data-aos-duration="800"
+          >
             <div className="flex flex-row gap-4 md:flex-col md:gap-5">
-              <SocialBtn src="/icons/facebook.svg" alt="Facebook" />
-              <SocialBtn src="/icons/x.svg" alt="X / Twitter" />
-              <SocialBtn src="/icons/instagram.svg" alt="Instagram" />
-              <SocialBtn src="/icons/youtube.svg" alt="YouTube" />
-              <SocialBtn src="/icons/threads.svg" alt="Threads" />
+              {[
+                { src: "/icons/facebook.svg", alt: "Facebook" },
+                { src: "/icons/x.svg", alt: "X / Twitter" },
+                { src: "/icons/instagram.svg", alt: "Instagram" },
+                { src: "/icons/youtube.svg", alt: "YouTube" },
+                { src: "/icons/threads.svg", alt: "Threads" },
+              ].map((social, idx) => (
+                <div
+                  key={idx}
+                  data-aos="fade-up"
+                  data-aos-delay={idx * 50}
+                  data-aos-duration="400"
+                >
+                  <SocialBtn src={social.src} alt={social.alt} />
+                </div>
+              ))}
             </div>
           </div>
 
           {/* Form */}
-          <div className="w-full">
+          <div className="w-full" data-aos="fade-left" data-aos-duration="800">
             <CustomForm />
           </div>
         </div>

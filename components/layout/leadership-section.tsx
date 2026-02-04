@@ -17,7 +17,11 @@ const LeadershipSection = () => {
       {/* Content */}
       <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-2 lg:gap-16">
         {/* Image */}
-        <div className="relative h-64 w-full overflow-hidden rounded-lg sm:h-80 lg:order-2 lg:h-80">
+        <div
+          className="relative h-64 w-full overflow-hidden rounded-lg sm:h-80 lg:order-2 lg:h-80"
+          data-aos="fade-left"
+          data-aos-duration="800"
+        >
           <Image
             src="/images/leadership.png"
             alt="Leadership"
@@ -28,7 +32,11 @@ const LeadershipSection = () => {
         </div>
 
         {/* Text */}
-        <div className="order-2 space-y-4 lg:order-1">
+        <div
+          className="order-2 space-y-4 lg:order-1"
+          data-aos="fade-right"
+          data-aos-duration="800"
+        >
           <p className="text-xs tracking-wide text-[#231F2080] uppercase sm:text-sm">
             Global Pastor
           </p>
