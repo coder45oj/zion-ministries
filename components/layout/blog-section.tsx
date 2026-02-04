@@ -5,20 +5,20 @@ import { ArrowRight } from "lucide-react";
 
 const BlogSection = () => {
   return (
-    <section className="space-y-10">
-      <div className="max-w-2xl space-y-4">
-        <h2 className="text-3xl leading-tight font-semibold tracking-tight sm:text-4xl lg:text-5xl">
+    <section className="space-y-8 sm:space-y-10">
+      <div className="max-w-2xl space-y-3 sm:space-y-4">
+        <h2 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
           <span className="font-bold">Our</span>{" "}
           <span className="font-light">Blog & Devotional</span>
         </h2>
 
-        <p className="text-base leading-relaxed sm:text-lg">
+        <p className="text-sm leading-relaxed sm:text-base sm:leading-relaxed md:text-lg">
           Lorem ipsum dolor sit amet consectetur. Leo in sed magna sapien purus
           augue duis. Id imperdiet a tristique quam.
         </p>
       </div>
 
-      <div className="grid gap-5 place-self-center sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 place-self-center sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-8">
         {[...Array(6)].map((_, idx) => (
           <Card
             key={idx}

@@ -69,7 +69,9 @@ export default function RootLayout({
       >
         <div className="flex min-h-screen flex-col">
           <Navbar menuItems={MENU_ITEMS} />
-          <section className="flex-1 px-4 pb-20 md:px-6">{children}</section>
+          <section className="flex-1 pb-12 sm:pb-16 md:pb-20">
+            {children}
+          </section>
           <Footer />
         </div>
       </body>

@@ -4,9 +4,9 @@ import Image from "next/image";
 
 export default function ContactPage() {
   return (
-    <div className="container mx-auto space-y-24">
+    <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Map */}
-      <section className="relative overflow-hidden">
+      <section className="relative overflow-hidden rounded-lg sm:rounded-xl">
         <div className="aspect-video w-full bg-gray-200 sm:aspect-21/9">
           <iframe
             className="h-full w-full"
@@ -21,22 +21,22 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="space-y-12">
+      <section className="space-y-8 sm:space-y-12">
         {/* Heading */}
-        <div className="mx-auto max-w-2xl space-y-4 text-center">
-          <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
+        <div className="mx-auto max-w-2xl space-y-3 text-center sm:space-y-4">
+          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             <span className="font-bold">Drop a</span>{" "}
             <span className="font-light">Prayer Request</span>
           </h2>
 
-          <p className="text-base leading-relaxed sm:text-lg">
+          <p className="text-sm leading-relaxed sm:text-base sm:leading-relaxed md:text-lg">
             Sign up below for the latest news and updates from Zion Covenant
             Ministries
           </p>
         </div>
 
         {/* Content */}
-        <div className="grid gap-10 md:grid-cols-[auto_1fr] md:gap-16">
+        <div className="grid gap-8 sm:gap-10 md:grid-cols-[auto_1fr] md:gap-12 lg:gap-16">
           {/* Socials */}
           <div className="flex justify-center md:justify-start">
             <div className="flex flex-row gap-4 md:flex-col md:gap-5">

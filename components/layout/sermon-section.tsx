@@ -29,9 +29,9 @@ const items = [
 
 const SermonSection = () => {
   return (
-    <section className="space-y-10">
-      <div className="flex flex-wrap items-center justify-between gap-5">
-        <h2 className="text-3xl leading-tight font-semibold tracking-tight sm:text-4xl lg:text-5xl">
+    <section className="space-y-8 sm:space-y-10">
+      <div className="flex flex-wrap items-center justify-between gap-4 sm:gap-5">
+        <h2 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
           <span className="font-bold">Our</span>{" "}
           <span className="font-light">Sermons</span>
         </h2>

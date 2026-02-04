@@ -6,12 +6,14 @@ import MinistriesAccordion from "@/components/common/ministries-accordion";
 
 export default function About() {
   return (
-    <div className="container mx-auto space-y-24">
+    <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Hero section */}
-      <section className="grid gap-16 py-5 md:grid-cols-2">
-        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center pl-4 text-[#0E1216]">
-          <h1 className="text-4xl leading-tight font-bold md:text-6xl">Us</h1>
-          <h2 className="font-mono text-2xl leading-tight font-normal md:text-4xl">
+      <section className="grid gap-8 py-4 sm:gap-12 sm:py-6 md:grid-cols-2 md:gap-16">
+        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]">
+          <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
+            Us
+          </h1>
+          <h2 className="font-mono text-xl leading-tight font-normal sm:text-2xl md:text-3xl lg:text-4xl">
             Glory of God.
             <br />
             Radical Grace.
@@ -19,7 +21,7 @@ export default function About() {
             Extravagant Worship.
           </h2>
 
-          <p className="mt-4 max-w-lg text-sm md:text-base">
+          <p className="mt-4 max-w-lg text-sm leading-relaxed sm:text-base sm:leading-relaxed">
             We are a Jesus Church. A small tribe of His followers connected by
             our common faith and a deep desire to see our city [and the world]
             come to know His power and beauty. We are not perfect. But Jesus is.
@@ -40,7 +42,7 @@ export default function About() {
       {/* Leadership section */}
       <section
         id="leadership"
-        className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:gap-16 lg:grid-cols-[45%_55%]"
+        className="mx-auto grid max-w-6xl items-center gap-8 sm:gap-12 lg:grid-cols-[45%_55%] lg:gap-16"
       >
         <div className="relative h-64 w-full overflow-hidden rounded-xl sm:h-80 lg:h-105">
           <Image
@@ -52,16 +54,16 @@ export default function About() {
           />
         </div>
 
-        <div className="max-w-xl">
-          <p className="mb-2 text-sm tracking-wide sm:text-base">
+        <div className="max-w-xl space-y-4">
+          <p className="text-xs tracking-wide sm:text-sm md:text-base">
             Our Leadership
           </p>
-          <h2 className="text-3xl leading-tight font-semibold tracking-tight sm:text-4xl lg:text-5xl">
+          <h2 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             <span className="font-bold">Pastor</span>{" "}
             <span className="font-light">John & Bridget</span>
           </h2>
 
-          <p className="mt-4 mb-8 text-sm leading-relaxed text-[#231F20]/80 sm:text-base">
+          <p className="text-sm leading-relaxed text-[#231F20]/80 sm:text-base sm:leading-relaxed">
             Lorem ipsum dolor sit amet consectetur. Nunc egestas aliquet
             lobortis turpis. Aliquet tristique in elementum sagittis leo nunc
             duis. At et ac tortor felis. Ipsum at ut sagittis blandit curabitur
@@ -83,7 +85,7 @@ export default function About() {
             </>
           }
         >
-          <div className="grid gap-6 md:grid-cols-2 lg:gap-10">
+          <div className="grid gap-6 sm:gap-8 md:grid-cols-2 lg:gap-10">
             <MissionBlock
               title="Mission"
               description="As A church is to teach and preach the undiluted word of God for salvation, deliverance, healing and raising intercessors in every Family."
@@ -114,7 +116,7 @@ export default function About() {
             </>
           }
         >
-          <div className="mx-auto grid max-w-6xl gap-6 place-self-center sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
+          <div className="mx-auto grid max-w-6xl gap-5 place-self-center sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-8">
             {[...Array(3)].map((_, idx) => (
               <ServiceCard
                 key={idx}

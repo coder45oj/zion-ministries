@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function BlogDetailsPage() {
   return (
-    <section className="container mx-auto space-y-14">
-      <div className="relative h-100 w-full overflow-hidden">
+    <section className="container mx-auto space-y-8 px-4 sm:space-y-10 sm:px-6 md:space-y-14 xl:max-w-4xl 2xl:max-w-screen-2xl">
+      <div className="relative h-64 w-full overflow-hidden rounded-lg sm:h-80 md:h-100">
         <Image
           src="/images/blog.jpg"
           alt="Blog cover"
@@ -13,12 +13,12 @@ export default function BlogDetailsPage() {
         />
       </div>
 
-      <div className="space-y-6">
-        <h1 className="text-2xl leading-snug font-semibold tracking-tight text-[#1B1B1F] sm:text-3xl lg:text-4xl">
+      <div className="space-y-5 sm:space-y-6">
+        <h1 className="text-xl leading-snug font-semibold tracking-tight text-[#1B1B1F] sm:text-2xl md:text-3xl lg:text-4xl">
           Lorem ipsum dolor sit amet consectetur.
         </h1>
 
-        <p className="text-base leading-relaxed text-[#1B1B1F]/80 sm:text-lg">
+        <p className="text-sm leading-relaxed text-[#1B1B1F]/80 sm:text-base sm:leading-relaxed md:text-lg">
           Lorem ipsum dolor sit amet consectetur. Leo in sed magna sapien purus
           augue duis. Id imperdiet a tristique quam ultrices tiLorem ipsum dolor
           sit amet consectetur. Leo in sed magna sapien purus augue duis. Id

@@ -9,10 +9,9 @@ import ServicesSection from "@/components/layout/services-section";
 
 export default function Home() {
   return (
-    // <div className="mx-auto space-y-24 xl:max-w-7xl 2xl:max-w-screen-2xl">
-    <section className="space-y-24">
+    <section className="space-y-16 px-4 sm:space-y-20 sm:px-6 lg:space-y-24">
       <HeroSection />
-      <div className="container mx-auto space-y-24">
+      <div className="container mx-auto space-y-16 sm:space-y-20 lg:space-y-24">
         <MissionSection />
         <LeadershipSection />
         <BlogSection />

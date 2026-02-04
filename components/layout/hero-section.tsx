@@ -19,8 +19,8 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-[linear-gradient(270deg,rgba(0,0,0,0)_36.5%,rgba(0,0,0,0.75)_62.09%)]" />
 
       {/* Content */}
-      <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center pl-4 text-white sm:pl-12 md:pl-16">
-        <h1 className="text-4xl leading-tight font-bold md:text-6xl">
+      <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center px-4 text-white sm:px-8 md:px-12 lg:px-16">
+        <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
           For God.
           <br />
           For People.
@@ -29,11 +29,11 @@ const HeroSection = () => {
           <br />
           For the World.
         </h1>
-        <p className="mt-4 max-w-lg text-lg text-white/80 md:text-xl">
+        <p className="mt-4 max-w-lg text-base leading-relaxed text-white/80 sm:text-lg sm:leading-relaxed md:text-xl">
           Lorem ipsum dolor sit amet consectetur. Leo in sed magna sapien purus
           augue duis...
         </p>
-        <div className="mt-6">
+        <div className="mt-5 sm:mt-6">
           <Button
             asChild
             size="lg"

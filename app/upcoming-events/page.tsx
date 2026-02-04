@@ -13,18 +13,18 @@ import {
 
 export default function EventsPage() {
   return (
-    <div className="container mx-auto space-y-24">
+    <div className="container mx-auto space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-24">
       {/* Hero section */}
-      <section className="grid gap-16 py-5 md:grid-cols-2">
-        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center pl-4 text-[#0E1216]">
-          <h1 className="text-4xl leading-tight font-bold md:text-6xl">
+      <section className="grid gap-8 py-4 sm:gap-12 sm:py-6 md:grid-cols-2 md:gap-16">
+        <div className="relative z-20 flex h-full max-w-4xl flex-col justify-center text-[#0E1216]">
+          <h1 className="text-3xl leading-tight font-bold sm:text-4xl md:text-5xl lg:text-6xl">
             Upcoming
           </h1>
-          <h2 className="font-mono text-2xl leading-tight font-normal md:text-4xl">
+          <h2 className="font-mono text-xl leading-tight font-normal sm:text-2xl md:text-3xl lg:text-4xl">
             at Zion Covenant Ministries
           </h2>
 
-          <p className="my-4 max-w-lg text-sm md:text-base">
+          <p className="my-4 max-w-lg text-sm leading-relaxed sm:text-base sm:leading-relaxed">
             See what&apos;s coming up at our locations in Atlanta and Washington
             DC. Filter the list below to see what&apos;s happening near you!
           </p>
@@ -64,7 +64,7 @@ export default function EventsPage() {
               </div>
 
               <div>
-                <h3 className="mb-3 text-sm font-medium tracking-wide">
+                <h3 className="mb-3 text-xs font-medium tracking-wide sm:text-sm">
                   Filter By
                 </h3>
                 <div className="space-y-3">
