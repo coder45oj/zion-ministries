@@ -75,7 +75,7 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
                   </DropdownMenuTrigger>
                   <DropdownMenuContent
                     // align="start"
-                    className="mt-2 space-y-2 rounded-sm border-none py-4 shadow-none"
+                    className="mt-2 space-y-2 rounded-none border-none py-4 shadow-none"
                   >
                     {item.subMenu.map((subItem, idx) => (
                       <DropdownMenuItem

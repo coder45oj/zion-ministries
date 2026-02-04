@@ -1,5 +1,15 @@
+import EventCard from "@/components/common/event-card";
 import SectionBlock from "@/components/common/section-block";
+import { Input } from "@/components/ui/input";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 
 export default function EventsPage() {
   return (
@@ -39,7 +49,79 @@ export default function EventsPage() {
             </>
           }
         >
-          <div className="grid gap-6 md:grid-cols-2 lg:gap-10"></div>
+          <div className="grid gap-6 lg:grid-cols-[280px_1fr] lg:gap-8">
+            <div className="space-y-6">
+              <div>
+                <h3 className="mb-3 text-sm font-medium tracking-wide">
+                  Search
+                </h3>
+                <Input
+                  name="search"
+                  type="text"
+                  placeholder="KEYWORD"
+                  className="max-w-sm rounded-sm border-0 bg-white shadow-none ring-0!"
+                />
+              </div>
+
+              <div>
+                <h3 className="mb-3 text-sm font-medium tracking-wide">
+                  Filter By
+                </h3>
+                <div className="space-y-3">
+                  <Select>
+                    <SelectTrigger className="w-full rounded-sm border-0 bg-white px-3 py-1 shadow-none ring-0!">
+                      <SelectValue placeholder="City" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="atlanta">Atlanta</SelectItem>
+                      <SelectItem value="dc">Washington DC</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Select>
+                    <SelectTrigger className="w-full rounded-sm border-0 bg-white px-3 py-1 shadow-none ring-0!">
+                      <SelectValue placeholder="Location" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="downtown">Downtown</SelectItem>
+                      <SelectItem value="midtown">Midtown</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Select>
+                    <SelectTrigger className="w-full rounded-sm border-0 bg-white px-3 py-1 shadow-none ring-0!">
+                      <SelectValue placeholder="Ministry" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="worship">Worship</SelectItem>
+                      <SelectItem value="outreach">Outreach</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div>
+                {[...Array(10)].map((_, idx) => (
+                  <EventCard key={idx} />
+                ))}
+              </div>
+
+              <div className="mt-4 flex items-center justify-between">
+                <button
+                  type="button"
+                  className="cursor-pointer rounded-full p-2 transition-colors duration-300 hover:bg-gray-200"
+                >
+                  <ArrowLeft />
+                </button>
+                <button
+                  type="button"
+                  className="cursor-pointer rounded-full p-2 transition-colors duration-300 hover:bg-gray-200"
+                >
+                  <ArrowRight />
+                </button>
+              </div>
+            </div>
+          </div>
         </SectionBlock>
       </section>
     </div>
