@@ -69,7 +69,7 @@ export default function RootLayout({
         className={`${clashDisplay.variable} ${georgia.variable} font-sans antialiased`}
       >
         <AOSInit />
-        <div className="flex min-h-screen flex-col">
+        <div className="flex min-h-screen flex-col overflow-x-hidden">
           <Navbar menuItems={MENU_ITEMS} />
           <section className="flex-1 pb-12 sm:pb-16 md:pb-20">
             {children}

@@ -50,8 +50,8 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
         <Brand />
 
         {/* Desktop Links */}
-        <div className="hidden items-center gap-8 md:flex">
-          <div className="flex items-center gap-8 text-base font-medium">
+        <div className="items-center gap-8 lg:flex">
+          <div className="hidden items-center gap-8 text-base font-medium lg:flex">
             {menuItems.map((item, idx) =>
               item.subMenu ? (
                 <DropdownMenu
@@ -108,35 +108,43 @@ const Navbar = ({ menuItems = [] }: NavbarProps) => {
               ) : null,
             )}
           </div>
-          <Button
-            size="lg"
-            asChild
-            className="rounded-4xl bg-[#302E8F]! text-sm transition hover:opacity-90 sm:text-base"
-          >
-            <Link href="#">Watch Live</Link>
-          </Button>
-        </div>
 
-        {/* Mobile */}
-        <Sheet open={open} onOpenChange={setOpen}>
-          <SheetTrigger asChild>
-            <Button variant="ghost" size="icon" className="ring-0! md:hidden">
-              <Menu className="size-6" />
-              <span className="sr-only">Toggle menu</span>
+          <div className="flex items-center gap-2">
+            <Button
+              size="lg"
+              asChild
+              className="rounded-4xl bg-[#302E8F]! text-sm transition hover:opacity-90 sm:text-base"
+            >
+              <Link href="#">Watch Live</Link>
             </Button>
-          </SheetTrigger>
 
-          <SheetContent
-            side="left"
-            className="w-60 px-5 py-10 sm:w-75 md:hidden"
-          >
-            <SheetTitle className="sr-only" />
-            <SheetDescription className="sr-only" />
-            <nav className="flex flex-col space-y-4">
-              <MenuItemComponent menuItems={menuItems} onClose={onClose} />
-            </nav>
-          </SheetContent>
-        </Sheet>
+            {/* Mobile */}
+            <Sheet open={open} onOpenChange={setOpen}>
+              <SheetTrigger asChild>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="ring-0! lg:hidden"
+                >
+                  <Menu className="size-8" />
+                  <span className="sr-only">Toggle menu</span>
+                </Button>
+              </SheetTrigger>
+
+              <SheetContent
+                side="left"
+                showCloseButton={false}
+                className="w-60 px-5 py-10 sm:w-75 md:hidden"
+              >
+                <SheetTitle className="sr-only" />
+                <SheetDescription className="sr-only" />
+                <nav className="flex flex-col space-y-4">
+                  <MenuItemComponent menuItems={menuItems} onClose={onClose} />
+                </nav>
+              </SheetContent>
+            </Sheet>
+          </div>
+        </div>
       </div>
     </nav>
   );
@@ -166,7 +174,7 @@ const MenuItemComponent = ({
               <ChevronDown />
             </Button>
             {isOpen && (
-              <div className="flex flex-col items-start gap-3 pt-2 pl-4 text-sm">
+              <div className="flex flex-col items-start gap-3 pt-2 pl-4">
                 {item.subMenu.map((subItem: SubMenuItem, subIdx: number) => (
                   <Link
                     href={subItem.slug}
@@ -198,14 +206,14 @@ const MenuItemComponent = ({
         ) : null,
       )}
 
-      <Button
+      {/* <Button
         size="lg"
         asChild
         className="w-full rounded-none bg-[#302E8F]! text-base"
         onClick={onClose}
       >
         <Link href="#">Watch Live</Link>
-      </Button>
+      </Button> */}
     </div>
   );
 };
