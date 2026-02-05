@@ -10,6 +10,7 @@ const Brand = () => {
         height={60}
         alt="logo"
         priority
+        fetchPriority="high"
       />
     </Link>
   );
