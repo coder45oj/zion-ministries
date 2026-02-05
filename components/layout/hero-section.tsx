@@ -16,7 +16,7 @@ const HeroSection = () => {
       />
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-[linear-gradient(270deg,rgba(0,0,0,0)_36.5%,rgba(0,0,0,0.75)_62.09%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(19,18,31,0.85)_30%,rgba(23,22,38,0.16)_100%)]" />
 
       {/* Content */}
       <div
